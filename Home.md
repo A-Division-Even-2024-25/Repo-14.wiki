@@ -1,2 +1,2 @@
-# Engineering Exploration
-## Thread Forge
+# Team Information
+
